@@ -19,3 +19,5 @@ I recommend you to use texture of 512×512 more is useless.
 
 > [!NOTE]  
 > The mod automatically resize the icon to 64x64 and if there is no `icon.png` in the folder, the mod create one using the `_BaseColorMap.png`.
+
+You can also put a JSON file next to the PNG file, to control all the parameter of your surface. You can find examples of JSON in the [ELT-Surfaces](https://github.com/AlphaGaming7780/ELT-Surfaces) mod or if you want to see the game surface go [here](https://github.com/AlphaGaming7780/ExtraLandscapingTools/tree/DEV/ExempleJSONSurface).
